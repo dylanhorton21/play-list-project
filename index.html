@@ -29,21 +29,95 @@
       color: var(--ddd-primary-17);
     }
   </style>
+
   <title>play-list-project</title>
 </head>
 
 <body>
+
   <div id="demo">
+
     <h1>play-list-project</h1>
+
+
+    <!-- DOTS TEST -->
+    <h2>Dots Test</h2>
+
+    <play-list-dots count="5" index="2"></play-list-dots>
+
+
+    <!-- SLIDE TEST (for verifying scroll works) -->
+    <h2>Slide test</h2>
+
+    <play-list-slide
+      top-heading="Top line heading"
+      second-heading="Slide 1, sub-heading"
+    >
+      <p>the more words added here, there is more scroll</p>
+      <p>add more lines and you can scroll more</p>      <p>add more lines and you can scroll more</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+      <p>ex</p>
+
+
+    </play-list-slide>
+
+
+    <!-- PLAYLIST DEMO -->
+    <h2>Playlist Demo</h2>
+
+    <play-list-project index="0">
+      <play-list-slide top-heading="Top line heading" second-heading="Slide 1, sub-heading">
+        <p>slide number one</p>
+      </play-list-slide>
+
+      <play-list-slide top-heading="Top line heading" second-heading="Slide 2, sub-heading">
+        <p>slide number two</p>
+      </play-list-slide>
+
+      <play-list-slide top-heading="Top line heading" second-heading="Slide 3, sub-heading">
+        <p>slide number three</p>
+      </play-list-slide>
+    </play-list-project>
+
+
+    
+
+
     <!-- this is going to do whatever the tag's defaults are -->
+
     <h2>Default</h2>
     <play-list-project></play-list-project>
+
+
     <h2>Slot usage</h2>
-    <play-list-project data-accent="2" data-primary="17"><div>Sample slot content</div></play-list-project>
+    <play-list-project data-accent="2" data-primary="17">
+      <div>Sample slot content</div>
+    </play-list-project>
+
+
     <h2>Property usage</h2>
     <play-list-project id="example" title="Sample property title"></play-list-project>
+
   </div>
+
+
+  <!-- LOAD COMPONENT FILES -->
+  <script type="module" src="./play-list-slide.js"></script>
+  <script type="module" src="./play-list-dots.js"></script>
   <script type="module" src="./play-list-project.js"></script>
+
+
 
   <!-- Take HAX, the Web and you further down the rabbit hole -->
   <style>
@@ -81,36 +155,47 @@
       color: var(--ddd-theme-default-globalNeon);
     }
   </style>
+
+
   <details id="follow-the-white-rabbit" open>
     <summary>How to Develop</summary>
     <div class="content">
+
       <p>
-      
-        <strong>Checkout project on github:</strong> <a href="https://github.com/dylanhorton21/play-list-project" target="_blank" rel="nofollow">dylanhorton21/play-list-project</a>
-        
+        <strong>Checkout project on github:</strong>
+        <a href="https://github.com/dylanhorton21/play-list-project" target="_blank" rel="nofollow">
+          dylanhorton21/play-list-project
+        </a>
       </p>
+
       <p>
         You can edit the current page by modifying <code>index.html</code><br />
         To edit your <strong>play-list-project</strong> tag, modify <code>src/play-list-project.js</code>.
         This file contains all the HTML, CSS and JavaScript used to render your elements above!
       </p>
+
       <p>
         Web components are easy to follow once you get used to their pattern.
         Below are links to help on your journey. Good luck, we need you!
       </p>
+
       <ul>
         <li><a href="https://haxtheweb.org/documentation/ddd" target="_blank">🧑‍🎨 Learn DDD HAX Design system</a></li>
         <li><a href="https://lit.dev/playground/" target="_blank" rel="nofollow">🔥 Learn Lit</a></li>
         <li><a href="https://hax.psu.edu" target="_blank">🧙 HAX The Web @ Penn State</a></li>
       </ul>
+
       <h2>Join and Share HAX</h2>
+
       <ul>
         <li><a href="https://github.com/haxtheweb/issues/issues" target="_blank" rel="nofollow">🔮 Ideas to HAX Harder, Better, Faster, Stronger</a></li>
         <li><a href="https://bit.ly/hax-the-linkedin" target="_blank" rel="nofollow">👔 Share on LinkedIn</a></li>
         <li><a href="https://bit.ly/hax-the-x" target="_blank" rel="nofollow">🧵 Tweet on X</a></li>
         <li><a href="https://bit.ly/hax-discord" target="_blank" rel="nofollow">💬 Join Community</a></li>
       </ul>
+
       <h2>Learn the languages and tools</h2>
+
       <ul>
         <li><a href="https://w3schools.com" target="_blank" rel="nofollow">🌐 Learn HTML</a></li>
         <li><a href="https://web.dev/learn/css/" target="_blank" rel="nofollow">🎨 Learn CSS</a></li>
@@ -119,13 +204,17 @@
         <li><a href="https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/" target="_blank" rel="nofollow">📦 Learn NPM</a></li>
         <li><a href="http://learnux.io" target="_blank" rel="nofollow">📐 Learn UX / UI development</a></li>
       </ul>
+
       <h2>Find purpose and inspiration</h2>
+
       <ul>
         <li><a href="https://www.youtube.com/watch?v=eC7xzavzEKY" target="_blank" rel="nofollow">🐟 This is Water - David Foster Wallace</a></li>
         <li><a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="nofollow">🏗️ Secrets of Life - Steve Jobs</a></li>
         <li><strong>💡 <em>Never. Stop. Innovating.</em></strong></li>
       </ul>
+
     </div>
   </details>
+
 </body>
 </html>
